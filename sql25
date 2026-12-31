@@ -1,0 +1,13 @@
+select
+	pr.province_name,
+	count(patient_id) as patient_count
+from
+	patients as p
+left join 
+	province_names as pr
+on
+	p.province_id = pr.province_id
+group by
+	province_name
+order by
+	patient_count desc;
