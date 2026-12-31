@@ -1,0 +1,8 @@
+select
+	count(*) as total_patients
+from
+	patients
+where
+	year(birth_date) = 2010;
+    
+    
