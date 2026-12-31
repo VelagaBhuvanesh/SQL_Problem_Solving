@@ -1,0 +1,14 @@
+select
+	p1.first_name,
+    p1.last_name,
+    max(p2.height)
+from
+	patients as p1
+inner join
+	patients as p2
+on
+	p1.patient_id = p2.patient_id
+
+
+    
+ 
