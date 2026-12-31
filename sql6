@@ -1,0 +1,11 @@
+select
+	p.first_name,
+    p.last_name,
+    pr.province_name
+from
+	patients as p 
+left join
+	province_names as pr
+on	
+	p.province_id = pr.province_id;
+	
