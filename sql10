@@ -1,0 +1,10 @@
+select
+	count(*) as total_admissions
+from
+	admissions 
+;
+
+
+
+    
+ 
