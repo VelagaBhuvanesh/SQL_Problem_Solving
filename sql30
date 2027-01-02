@@ -1,0 +1,17 @@
+select
+	concat(p.first_name," ",p.last_name) as patient_name,
+    max(a.admission_date) as admission_date,
+    concat(d.first_name," ",d.last_name) as doctor_name
+from
+	admissions as a 
+left join
+	patients as p 
+on
+	a.patient_id = p.patient_id
+left join
+	doctors as d 
+on
+	d.doctor_id = a.attending_doctor_id
+group by
+	a.patient_id;
+    
