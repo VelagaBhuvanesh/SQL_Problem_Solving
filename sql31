@@ -1,0 +1,15 @@
+select
+	max(daily_visits) as max_visits,
+    min(daily_visits) as min_visits,
+    round(avg(daily_visits),2) as average_visits
+from(
+
+
+
+select
+	admission_date,
+    count(*) as daily_visits
+from
+	admissions
+group by
+	admission_date) as daily_counts;
