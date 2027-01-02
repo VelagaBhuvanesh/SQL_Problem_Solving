@@ -1,0 +1,10 @@
+select 
+first_name,last_name,'Patient' as role
+from patients
+
+
+union all
+
+select 
+first_name,last_name,'Doctor' as role
+from doctors;
